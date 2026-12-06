@@ -9,7 +9,7 @@
 [![Instagram](icons/instagram.png)](https://www.instagram.com/devziaus)
 [![Linkedin](icons/linkedin.png)](https://www.linkedin.com/in/devziaus)
 [![Whatsapp](icons/whatsapp.png)](https://wa.me/message/KKFDKSU6GSCRJ1) 
-[![Email](icons/email.png)](mailto:contact@devziaus.xyz)
+[![Email](icons/email.png)](mailto:contact@devziaus.tech)
 - 😍 Visitors ![](https://visitor-badge.glitch.me/badge?page_id=devziaus.devziaus)
 - 🎯 Skills - [![My Skills](https://skillicons.dev/icons?i=nodejs,react,mongodb,express,git,laravel,mysql,js,html,CSS,linux,vscode)](https://skillicons.dev)
 - 📈 my github stats
